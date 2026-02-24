@@ -1,0 +1,9 @@
+// src/vm/cpuError.ts
+
+export enum CPUError {
+   NONE = 0,
+   INVALID_OPCODE,
+   INVALID_REGISTER,
+   INVALID_MEMORY = 'INVALID_MEMORY',
+   INVALID_OPERAND = 'INVALID_OPERAND',
+}
